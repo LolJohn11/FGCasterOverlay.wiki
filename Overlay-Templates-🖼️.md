@@ -13,23 +13,22 @@ Once you have your new template files and folders set up and ready, you can modi
 
 # 🎨 Editing a template (WIP)
 > [!NOTE]
-> The following instructions are for the templates using the latest EzColor style and structure.
->
-> Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/3.-Overlay-Templates-%F0%9F%96%BC%EF%B8%8F#differences-between-template-types-ezcolor-vs-img)" chapter on this page for important info on how to modify the old "IMG" style templates.
+> The following instructions are for the templates using the latest EzColor style and structure.<br>
+> Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC%EF%B8%8F#differences-between-template-types-ezcolor-vs-img)" chapter on this page for important info on how to modify the old "IMG" style templates.
 ## Game & Tag Mode
-Each template has two settings at the top of the `template.html` file that are required to make the character selection and player display mode work correctly.
-**Game**
+Each template has two settings at the top of the `template.html` file that are required to make the character selection and player display mode work correctly.<br>
+### Game
 The first one is used to assign which game the template is used for:
 ```
 <input type="hidden" id="overlayGame" value="" />
 ```
-To set up this value correctly, go to the [fightersgeneration.com](https://www.fightersgeneration.com/games1.html) website and find the page with your desired game. Once there, copy the last part of the URL without the `.html` part and paste it inbetween the brackets inside of the `value=""` part of the line.
+To set up this value correctly, go to the [fightersgeneration.com](https://www.fightersgeneration.com/games1.html) website and find the page with your desired game. Once there, copy the last part of the URL without the `.html` part and paste it in between the brackets inside of the `value=""` part of the line.<br>
 For example, for Tekken 8, the page is `https://www.fightersgeneration.com/games/tekken8.html`, so this code line should look like this:
 ```
 <input type="hidden" id="overlayGame" value="tekken8" />
 ```
-**Tag Mode**
-The second line is used to determine whether the template is set to support a tag-based game with more than one character per player and\or two players per side:
+### Tag Mode
+The second line is used to determine whether the template is set to support a tag-based game with more than one character per player and/or two players per side:
 ```
 <input type="hidden" id="isTagGame" value="false" />
 ```
