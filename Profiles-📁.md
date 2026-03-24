@@ -1,4 +1,4 @@
-You can store pre-made profiles of players with their data and quickly select them on the go to populate the overlay.
+You can store pre-made profiles of players with their data and quickly select them on the go to populate the overlay.<br>
 Player data includes name, clan tag, ID, image, and a list of preferred characters. Team data includes team name and image.
 
 ## Player profiles
