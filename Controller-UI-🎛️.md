@@ -36,4 +36,4 @@ This page is designed to help you understand how to operate the Controller UI po
 ## Settings Panel
 ![image](./UI_settingspanel.jpg)
 ## Additional Notes
-* When a button's icon is colored in green, this is used to indicate that some fields inside that button's related panels are populated with data. Use this to check at a glance which fields might be populated and which are empty.
+* When a button's icon is colored in <font color="green">green</font>, this is used to indicate that some fields inside that button's related panels are populated with data. Use this to check at a glance which fields might be populated and which are empty.
