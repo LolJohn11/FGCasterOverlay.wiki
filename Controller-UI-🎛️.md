@@ -63,6 +63,12 @@ The Controller UI also includes helpful tooltips shown on hover to help you on y
 3. **Settings button** - Opens up the Settings panel.
 ## Casters Panel
 ![image](./UI_casterspanel.jpg)
+1. **Caster name input field** - Used to input the caster names, which, in default overlay templates, are shown at the bottom of the screen.
+2. **Caster platform selector** - Each button opens up the field for filling out the tag for that caster's given social media platform. The buttons become colored with each platform's respective color if a value is present for that given caster field. In default overlay templates, the platform tags are visually cycled together with caster names as part of the animation in the overlay. Currently supported platforms are:
+    * Twitch
+	* Twitter / X
+	* YouTube
+	* Instagram
 ## Settings Panel
 ![image](./UI_settingspanel.jpg)
 1. **UI Scale** - Use this to adjust the scale of the Controller interface. 90% scale fits into a window half the width of a 1080p screen, while 100% fits into entire width of a 1080p monitor in a vertical orientation. Play around with this setting to find the value that works best for your setup.
