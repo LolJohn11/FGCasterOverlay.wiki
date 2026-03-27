@@ -43,18 +43,18 @@ The Controller UI also includes helpful tooltips shown on hover to help you on y
 ### Event Stage Block
 ![image](./UI_stageblock.jpg)
 1. **Main Stage selector** - Sets the first half of the event stage title. Can be set independently from the "sub stage" title.
-    * **P** = Pools
-    * **RR** = Round Robin
-    * **GF** = Grand Finals
-    * **W** = Winners
-    * **L** = Losers
-    * **C** = Custom text input - brings up the custom text input field to set a custom value for both Main and Sub stage text.
+    - **P** = Pools
+    - **RR** = Round Robin
+    - **GF** = Grand Finals
+    - **W** = Winners
+    - **L** = Losers
+    - **C** = Custom text input - brings up the custom text input field to set a custom value for both Main and Sub stage text.
 2. **Sub Stage selector** - Sets the second half of the event stage title. Can be set independently from the "main stage" title.
-    * **Q** = Quarterfinals
-    * **S** = Semifinals
-    * **F** = Finals
-    * **R** = Round (brings up the round number selector when activated)
-    * **BR** = Bracket Reset
+    - **Q** = Quarterfinals
+    - **S** = Semifinals
+    - **F** = Finals
+    - **R** = Round (brings up the round number selector when activated)
+    - **BR** = Bracket Reset
 3. **Round number selector** - Select the number of the current round. This block is only visible when the "Round" sub stage is selected.
 ### Extras Block
 ![image](./UI_extrablock.jpg)
@@ -65,14 +65,14 @@ The Controller UI also includes helpful tooltips shown on hover to help you on y
 ![image](./UI_casterspanel.jpg)
 1. **Caster name input field** - Used to input the caster names, which, in default overlay templates, are shown at the bottom of the screen.
 2. **Caster platform selector** - Each button opens up the field for filling out the tag for that caster's given social media platform. The buttons become colored with each platform's respective color if a value is present for that given caster field. In default overlay templates, the platform tags are visually cycled together with caster names as part of the animation in the overlay. Currently supported platforms are:
-    * Twitch
-	* Twitter / X
-	* YouTube
-	* Instagram
+    - Twitch
+	- Twitter / X
+	- YouTube
+	- Instagram
 ## Settings Panel
 ![image](./UI_settingspanel.jpg)
 1. **UI Scale** - Use this to adjust the scale of the Controller interface. 90% scale fits into a window half the width of a 1080p screen, while 100% fits into the full width of a 1080p monitor in a vertical orientation. Play around with this setting to find the value that works best for your setup.
 2. **Overlay Tempalte Selector** - Switches between available overlay templates.
 3. **Force update character list toggle** - When enabled, switching templates or reloading the UI will forcibly update the character list for the game that is tied to the currently selected template. Use this to auto-update character lists for games that already have populated character lists but need to be updated with new ones from the game's web page on [fightersgeneration.com](https://www.fightersgeneration.com/games1.html).
 ## Additional Notes
-* When a button's icon is colored in green (or some other odd color, as in the case of the caster platform buttons), this is used to indicate that some fields inside that button's related panels are populated with data. Use this to check at a glance which fields might be populated and which are empty.
+- When a button's icon is colored in green (or some other odd color, as in the case of the caster platform buttons), this is used to indicate that some fields inside that button's related panels are populated with data. Use this to check at a glance which fields might be populated and which are empty.
