@@ -14,7 +14,7 @@ Once you have your new template files and folders set up and ready, you can modi
 # 🎨 Editing a template (WIP)
 > [!NOTE]
 > The following instructions are for the templates using the latest EzColor style and structure.<br>
-> Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC%EF%B8%8F#differences-between-template-types-ezcolor-vs-img)" chapter on this page for important info on how to modify the old "IMG" style templates.
+> Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#differences-between-template-types-ezcolor-vs-img)" chapter on this page for important info on how to modify the old "IMG" style templates.
 ## Game & Tag Mode
 Each template has two settings at the top of the `template.html` file that are required to make the character selection and player display mode work correctly.<br>
 ### Game
