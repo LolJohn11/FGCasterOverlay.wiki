@@ -14,7 +14,8 @@ Once you have your new template files and folders set up and ready, you can modi
 # 🎨 Editing a template (WIP)
 > [!NOTE]
 > The following instructions are for the templates using the latest EzColor style and structure.<br>
-> Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#differences-between-template-types-ezcolor-vs-img)" chapter at the bottom of this page for important info on how to modify the old "IMG" style templates.<br>
+> Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#differences-between-template-types-ezcolor-vs-img)" chapter at the bottom of this page for important info on how to modify the old "IMG" style templates.
+
 **Additional tips:** 
 - Some style properties might reside in the HTML file, but most of the style properties are stored in the CSS file; either way, look in both files to see exactly where the needed property you seek is. For the most part, individual element's stlye properties are in the CSS files, while more general layout styles (for wrappers and containers, for example) are in the HTML files.
 - Developer console in your browser is your friend! If you want to see what's going on in the overlay, or find out the name or the code of a specific element you see in the overlay, open it in your browser using the same link you put inthe streaming software as a borser source, and then open the browser console to check the elements. On Chrome-based browsers, for example, you can do it by presing F12 or Ctrl+Shift+I.
