@@ -16,9 +16,9 @@ Once you have your new template files and folders set up and ready, you can modi
 > The following instructions are for the templates using the latest EzColor style and structure.<br>
 > Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#differences-between-template-types-ezcolor-vs-img)" chapter at the bottom of this page for important info on how to modify the old "IMG" style templates.
 
-**Additional tips:** 
-- Some style properties might reside in the HTML file, but most of the style properties are stored in the CSS file; either way, look in both files to see exactly where the needed property you seek is. For the most part, individual element's stlye properties are in the CSS files, while more general layout styles (for wrappers and containers, for example) are in the HTML files.
-- Developer console in your browser is your friend! If you want to see what's going on in the overlay, or find out the name or the code of a specific element you see in the overlay, open it in your browser using the same link you put inthe streaming software as a borser source, and then open the browser console to check the elements. On Chrome-based browsers, for example, you can do it by presing F12 or Ctrl+Shift+I.
+> [!TIP]
+> - Some style properties might reside in the HTML file, but most of the style properties are stored in the CSS file; either way, look in both files to see exactly where the needed property you seek is. For the most part, individual element's stlye properties are in the CSS files, while more general layout styles (for wrappers and containers, for example) are in the HTML files.
+> - Developer console in your browser is your friend! If you want to see what's going on in the overlay, or find out the name or the code of a specific element you see in the overlay, open it in your browser using the same link you put inthe streaming software as a borser source, and then open the browser console to check the elements. On Chrome-based browsers, for example, you can do it by presing F12 or Ctrl+Shift+I.
 ## Game & Tag Mode
 Each template has two settings at the top of the `template.html` file that are required to make the character selection and player display mode work correctly.<br>
 ### Game
@@ -64,7 +64,7 @@ After that, specify that specific font for the desired text element via the CSS:
 }
 ```
 If you want to change the font for the *entire* overlay, you can address the `body` element within the CSS instead of specific elements.<br>
-**Note:** Changing fonts for the overlay will most likely require size and position adjustment for the overlay elements, so keep that in mind if you decide to do this.
+**Note:** Changing fonts for the overlay will most likely require size and position adjustment for the overlay elements, so keep that in mind if you decide to do this. You will also need to adjust the Text Autofit settings to make sure that it functions correctly foy our new font and text size (explained in [this section](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#data-elements-text--images)).
 ## Shapes & Background Elements
 Background images are defined at the top of the `debug-bg-container` class element.<br>
 In default templates, the following images are included:
@@ -72,6 +72,7 @@ In default templates, the following images are included:
 - Team 1 & 2 plaques, with and without the block for an image (4 images total)
 - Top info row background
 - Bottom caster row background
+
 If you wish to replace the SVG images with your own, please keep the following in mind:
 - In order for the shadow effect to be not clipped by the edges of the SVG's bounding box, you may need to adjust the `viewBox` parameter of an SVG element, together with `width` and `height` parameters.
 - For the player/team images, they must live inside of the player/team plaque SVG elements as an `<image>` HTML tag, and bound by the `clipPath` defined inside of the SVG, which is the same size and shape as the visible drawn box for the images. It is recommended to keep the `preserveAspectRatio` settings the same, but you are welcome to try different alignment modes for the images depending on your use case.
@@ -84,7 +85,37 @@ If you wish to replace the SVG images with your own, please keep the following i
 	- Minify: OFF
 	- Responsive: OFF
 ## Data Elements (Text & Images)
-The actual data elements consisting of text (and some images) is contained inside of the `scoreboardContainer` class element.
+The actual data elements consisting of text (and some images) is contained inside of the `scoreboardContainer` class element. In default templates, the data for player character and player ID is not shown anywhere, but it is being fed into the template as you can see from the following JS part of the template code:
+```
+const p1Char = Array.isArray(p1.character) ?
+	p1.character.join(', ') :
+	(p1.character || '')
+	.trim();
+const p2Char = Array.isArray(p2.character) ?
+	p2.character.join(', ') :
+	(p2.character || '')
+	.trim();
+
+const p1ID = (p1.id || '')
+	.trim();
+const p2ID = (p2.id || '')
+	.trim();
+```
+So if you wish to add them to the actual overlay display, you can do that by applying the same approach that is used for other similar data elements already present in the template.<br>
+You can also change the settings for how Text Autofit function works in case you change the font or text box sizes for the overlay elements. To do that, find the `Text Autofit` section in the template's JS code and go to the `textFitConfig` function, where you can set the maximum and minimum font sizes of different elements.<br>
+You can also adjust, remove, or create your own buffers if you need to fine tune the text size by goinf further down the code until you find the `fitAllTextElements` function, where you can find the following section that governs the text buffers:
+```
+// Adjust buffers for specific elements
+if (selector.includes('team1Name') || selector.includes('team2Name')) {
+	buffer = 5;
+} else if (selector.includes('topText')) {
+	buffer = 5;
+} else if (selector.includes('.score')) {
+	buffer = 5;
+} else if (selector.includes('team1Score') || selector.includes('team2Score')) {
+	buffer = 0;
+}
+```
 ## Animations
 
 ### Intro\Loading Animation
