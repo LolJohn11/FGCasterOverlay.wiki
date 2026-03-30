@@ -11,7 +11,7 @@ The files in the `img` and `fonts` folders can be named however you like, just d
 
 Once you have your new template files and folders set up and ready, you can modify the template using HTML, CSS, and JavaScript to achieve the desired look and functionality. You can read more about how this can be done in the next section.
 
-# 🎨 Editing a template (WIP)
+# 🎨 Editing a template
 > [!NOTE]
 > The following instructions are for the templates using the latest EzColor style and structure.<br>
 > Please refer to the "[Differences between template types](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#differences-between-template-types-ezcolor-vs-img)" chapter at the bottom of this page for important info on how to modify the old "IMG" style templates.
@@ -116,12 +116,25 @@ if (selector.includes('team1Name') || selector.includes('team2Name')) {
 	buffer = 0;
 }
 ```
+### Note on Caster tags
+Default templates include a feature that automatically adds an `@` symbol before the Twitter \ X tag of a caster. If you wich to disable this functionality, or add it to other social media caster tags, navigate to the JS code of the HTML file inside the `socket.on('update_scoreboard', data => {` function that says `caster1Info` and `caster2Info`, where you can change this with a replacement code line already prepared for you - just replace the actual code with the one that is in the comment to those groups of code.
 ## Animations
 
 ### Intro\Loading Animation
-
+Default templates include a "start-up" animation where the overlay elements slide into the screen on overlay load or refresh.<br>
+The animation is assigned to each animated element via the `data-anim` property in the HTML, with possible values being `up`, `down`, `left`, and `right`, which are the direction the element will slide **towards** during the animation. For example, an element sliding from top to bottom (appearing from the top of the screen and sliding downward) will have a `data-anim="down"` property. Note that since the data elements (images & text) and the background images are separate elements, be sure to assign the same animation parameters to them if you want them to be in sync with one another during the animation cycle.<br>
+If you wish to adjust the timing of the animation, you can do so in the `template.css` file by scrolling down to the section titled `Overlay animation keyframes` and adjusting the parameters there.
 ### Casters
-
+In default templates, the caster block at the bottom of the overlay cycles through the caster names and all available (e.g. non-empty) social media tags for said casters. To adjust how long each "stage" of the cycle stays visible on screem find the `Caster animation cycle` section of the JS code and inside, look at the `displayDurations` constant, where you can adjust the duration for each "stage" of the cycle individually (the number next to ex stage is time in miliseconds):
+```
+const displayDurations = {
+	name: 20000,
+    twitch: 6000,
+    twitter: 6000,
+    youtube: 6000,
+    instagram: 6000
+};
+```
 ***
 
 ## Differences between template types (EzColor vs IMG)

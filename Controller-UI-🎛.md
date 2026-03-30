@@ -69,6 +69,8 @@ The Controller UI also includes helpful tooltips shown on hover to help you on y
 	- Twitter / X
 	- YouTube
 	- Instagram
+	
+Please note that by default, the Twitter / X tag will automatically add a `@` symbol at the start of the tag. If you want to disable this feature, please see how you can do that on [this page](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#note-on-caster-tags).
 ## Settings Panel
 ![image](./UI_settingspanel.jpg)
 1. **UI Scale** - Use this to adjust the scale of the Controller interface. 90% scale fits into a window half the width of a 1080p screen, while 100% fits into the full width of a 1080p monitor in a vertical orientation. Play around with this setting to find the value that works best for your setup.
