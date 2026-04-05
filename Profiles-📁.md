@@ -28,6 +28,12 @@ Also, if you want to explicitly specify a multi-game character list (if, for exa
 	}
 ```
 
+### Import from brackets
+
+Starting with version 1.7.0, you can import player profiles from [Challonge](https://challonge.com/) and [Start.gg](https://www.start.gg/) by using the Bracket Panel in the Controller UI. To do this, you would need to generate an API key for whichever platform you will be importing the players from. While Start.gg only has one type of an API key, it is important in the Challonge's chase to use their "API v1 Key" for this process to work.<br>
+Upon import, the app will generate the player profiles in a folder that will be names the same as the name of the event the bracket is in plus the bracket name if the link to the event links to a specific bracket (only in the case of Start.gg).<br>
+Pleasse refer to the relevant section on the [Controller UI wiki page](https://github.com/LolJohn11/FGCasterOverlay/wiki/Controller-UI-%F0%9F%8E%9B#bracket-panel) for more information on how to operate this part of the app.
+
 ## Team profiles
 
 Put the team profile files in `/profiles/teams/` folder.<br>

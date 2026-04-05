@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page was last updated for the app version **1.6.1.** Newer releases might have UI differences not covered by this guide until it gets updated.<br>
+> This page was last updated for the app version **1.7.0**. Newer releases might have UI differences not covered by this guide until it gets updated.<br>
 
 This page is designed to help you understand how to operate the Controller UI portion of the app. It can look a little daunting at first, so hopefully this guide will help you get your bearings and start using the Controller to its maximum capacity.<br>
 The Controller UI also includes helpful tooltips shown on hover to help you on your way.
@@ -59,8 +59,9 @@ The Controller UI also includes helpful tooltips shown on hover to help you on y
 ### Extras Block
 ![image](./UI_extrablock.jpg)
 1. **Caster panel toggle** - Opens up the Casters Panel.
-2. **Top Center Text input field** - Use this to set the custom text for the overlay. In default templates, it is displayed in the middle of the upper informational panel, and between the Match Type and Event Stage texts.
+2. **Bracket panel toggle** - Opens up the Bracket Panel.
 3. **Settings button** - Opens up the Settings panel.
+4. **Top Center Text input field** - Use this to set the custom text for the overlay. In default templates, it is displayed in the middle of the upper informational panel, and between the Match Type and Event Stage texts.
 ## Casters Panel
 ![image](./UI_casterspanel.jpg)
 1. **Caster name input field** - Used to input the caster names, which, in default overlay templates, are shown at the bottom of the screen.
@@ -69,8 +70,17 @@ The Controller UI also includes helpful tooltips shown on hover to help you on y
 	- Twitter / X
 	- YouTube
 	- Instagram
-	
+
 Please note that by default, the Twitter / X tag will automatically add a `@` symbol at the start of the tag. If you want to disable this feature, please see how you can do that on [this page](https://github.com/LolJohn11/FGCasterOverlay/wiki/Overlay-Templates-%F0%9F%96%BC#note-on-caster-tags).
+## Bracket Panel
+![image](./UI_bracketpanel.jpg)
+1. **Platform API key fields** - Enter your API key for the respective platform. This is mandatory for making the player import function work. Please follow the instructions on how to get your API keys found in the documentation for each platforms:
+	- [Challonge](https://challonge.apidog.io/authorization-1726705m0)
+	- [Start.gg](https://developer.start.gg/docs/authentication)
+2. **Event link fields** - Input the link to the desired event or bracket in any of the correct formats.
+    - **For Challonge:** Either the full link `https://challonge.com/XXXXXXXX` or just the 4-digit event ID `XXXXXXXX`.
+	- **For Start.gg:**  `https://www.start.gg/tournament/{TOURNAMENT_NAME}/event/{EVENT_NAME}/brackets/{PHASE_ID}/{PHASE_GROUP_ID}` would be the link format for the full path to a specific event's bracket. You can also only keep everything up to and including the `{EVENT_NAME}` to get all players of the event, or include everything up to and including the `{PHASE_ID}` to get all players from a specific bracket group.
+3. **Import buttons** - Pressing either of these buttons will trigger the process of importing the list of players from the respective platform's link.
 ## Settings Panel
 ![image](./UI_settingspanel.jpg)
 1. **UI Scale** - Use this to adjust the scale of the Controller interface. 90% scale fits into a window half the width of a 1080p screen, while 100% fits into the full width of a 1080p monitor in a vertical orientation. Play around with this setting to find the value that works best for your setup.
