@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page was last updated for the app version **1.7.0**. Newer releases might have UI differences not covered by this guide until it gets updated.<br>
+> This page was last updated for the app version **1.7.1**. Newer releases might have UI differences not covered by this guide until it gets updated.<br>
 
 This page is designed to help you understand how to operate the Controller UI portion of the app. It can look a little daunting at first, so hopefully this guide will help you get your bearings and start using the Controller to its maximum capacity.<br>
 The Controller UI also includes helpful tooltips shown on hover to help you on your way.
