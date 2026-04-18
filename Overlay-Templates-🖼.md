@@ -38,7 +38,7 @@ The second line is used to determine whether the template is set to support a ta
 ```
 If your template is for a tag-based game, change this value to `true`, otherwise leave it at the default `false` value.
 ## Colors
-To adjust the colors of the background elements, open the `template.css` file, and at the very top of it, you should see the section called `SVG ELEMENTS COLOR SETTINGS`. Everything in that section of the code up until the text that says `END OF SVG ELEMENTS COLOR SETTINGS` is the settings for editing the colors of the overlay's visual elements. Each block of code has comments to show which group of parameters does what. Default values are provided in the comments next to each line so that you can always go back to the way things were before by posting the default values in place of the actual code.
+To adjust the colors of the overlay elements, open the `template.css` file, and at the very top of it, you should see the section called `SVG ELEMENTS COLOR SETTINGS`. Everything in that section of the code up until the text that says `END OF SVG ELEMENTS COLOR SETTINGS` is the settings for editing the colors of the overlay's visual elements. Each block of code has comments to show which group of parameters does what. Default values are provided in the comments next to each line so that you can always go back to the way things were before by posting the default values in place of the actual code.
 You can also adjust the colors of the text, if you wish, by writing additional CSS code pointing to specific elements, like this:
 ```
 #element {
